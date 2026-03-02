@@ -1,12 +1,17 @@
 import { motion } from 'motion/react';
 import { ExternalLink, Github, Sparkles } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
+import viedma from '../../assets/img/viedma.png'
+import isp from '../../assets/img/isp.png'
+import lavanderia from '../../assets/img/lavanderia.png'
+import sonrisa from '../../assets/img/sonrisa.png'
+
 
 const projects = [
   {
     title: 'Sistema de Gestión de Lavanderia',
     description: 'Plataforma web para la gestion de lavanderia de la UAB',
-    image: 'web application dashboard interface',
+    image: lavanderia,
     tags: ['React', 'Node.js', 'MongoDB'],
     github: 'https://github.com/piano7check/g4-lavanderia.git',
     demo: 'https://github.com/piano7check/g4-lavanderia.git',
@@ -15,7 +20,7 @@ const projects = [
   {
     title: 'Sistema de gestion ISP',
     description: 'Plataforma web para la gestion de los planes de internet.',
-    image: 'productivity app mobile interface',
+    image: isp,
     tags: ['Html', 'Css, TypeScript'],
     github: 'https://github.com/galmaraz/Sistema-de-Gesti-n-ISP.git',
     demo: 'https://github.com/galmaraz/Sistema-de-Gesti-n-ISP.git',
@@ -24,16 +29,16 @@ const projects = [
   {
     title: 'Pagina Web Hospital Viedman',
     description: 'Pagina informativa en desarrollo para el hospital viedma de Cochabamba.',
-    image: 'ecommerce website shopping modern',
+    image: viedma,
     tags: ['Html', 'Css, TypeScript'],
     github: 'https://github.com/galmaraz/gerencia_de_proyectos.git',
     demo: 'https://github.com/galmaraz/gerencia_de_proyectos.git',
     color: 'from-emerald-500/20 to-teal-500/20'
   },
   {
-    title: 'Portfolio Interactivo',
-    description: 'Sitio web personal con diseño futurista, animaciones fluidas y efectos 3D inmersivos.',
-    image: 'modern futuristic website design',
+    title: 'Clinica brillante sonrisa',
+    description: 'Sistema web para la clinica brillante sonrisa para predecir duracion del tratamiento de ortodoncia que esta en etapa de diseño ',
+    image: sonrisa,
     tags: ['React', 'Tailwind', 'Motion'],
     github: 'https://github.com',
     demo: 'https://example.com',
@@ -88,10 +93,10 @@ export function ProjectsSection() {
                 {/* Image container */}
                 <div className="relative overflow-hidden aspect-video">
                   <ImageWithFallback
-                    src=""
+                    src={project.image}
                     alt={project.title}
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    query={project.image}
+                  
                   />
                   {/* Gradient overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent opacity-60" />

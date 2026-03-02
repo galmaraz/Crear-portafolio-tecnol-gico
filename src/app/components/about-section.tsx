@@ -1,6 +1,8 @@
 import { motion } from 'motion/react';
 import { Code2, Sparkles, Rocket, GraduationCap, User } from 'lucide-react';
 import { ImageWithFallback } from './figma/ImageWithFallback';
+import mifoto from '../../assets/img/galia2.png'
+
 
 const highlights = [
   {
@@ -88,7 +90,7 @@ export function AboutSection({ profileImage }: AboutSectionProps) {
               {/* Image */}
               <div className="relative rounded-3xl overflow-hidden">
                 <ImageWithFallback
-                  src={profileImage}
+                  src={mifoto}
                   alt="Galia Almaraz Jaillita"
                   className="relative w-full aspect-square object-cover"
                   query="professional student technology"
